@@ -1,0 +1,8 @@
+ultralyticsplus==0.0.25
+ultralytics==8.0.25
+opencv-python
+opencv-python-headless
+streamlit
+torch
+numpy
+matplotlib
